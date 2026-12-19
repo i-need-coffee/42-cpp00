@@ -1,0 +1,19 @@
+# Build output
+obj/
+*.o
+*.d
+
+# Executables
+ex00/megaphone
+ex01/phonebook
+ex02/account
+
+# Editor and system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Test output
+*.log
