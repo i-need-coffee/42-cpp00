@@ -6,11 +6,13 @@
 /*   By: shadya <shadya@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 15:23:08 by shadya            #+#    #+#             */
-/*   Updated: 2026/12/20 17:41:16 by shadya           ###   ########.fr       */
+/*   Updated: 2026/12/20 17:54:13 by shadya           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Contact.hpp"
+
+/* Setters */
 
 void    Contact::setFirstName(const std::string& firstName)
 {
@@ -36,6 +38,8 @@ void    Contact::setDarkestSecret(const std::string& darkestSecret)
 {
     this->darkestSecret = darkestSecret;
 }
+
+/* Getters */
 
 std::string    Contact::getFirstName() const
 {
