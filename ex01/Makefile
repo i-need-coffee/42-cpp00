@@ -7,7 +7,10 @@ NAME			= phonebook
 CXX				= c++
 CXXFLAGS		= -Wall -Wextra -Werror -std=c++98
 
-SRCS			= phonebook.cpp
+SRCS			= main.cpp \
+				  PhoneBook.cpp \
+				  Contact.cpp
+
 OBJ_DIR			= obj
 OBJS			= $(SRCS:%.cpp=$(OBJ_DIR)/%.o)
 
