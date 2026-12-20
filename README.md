@@ -95,3 +95,5 @@ diff mine.log expected.log
 - https://cplusplus.com/doc/oldtutorial/program_structure/
 - https://www.programiz.com/cpp-programming/std-namespace
 - https://www.digitalocean.com/community/tutorials/string-uppercase-lowercase-c-plus-plus
+- https://www.w3schools.com/cpp/cpp_encapsulation.asp
+- https://stackoverflow.com/questions/760777/c-getters-setters-coding-style
