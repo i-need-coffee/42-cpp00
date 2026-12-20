@@ -6,17 +6,18 @@
 /*   By: shadya <shadya@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 15:14:36 by shadya            #+#    #+#             */
-/*   Updated: 2026/12/20 15:47:23 by shadya           ###   ########.fr       */
+/*   Updated: 2026/12/20 16:33:12 by shadya           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PHONE_BOOK_HPP
-# define PHONE_BOOK_HPP
+#ifndef PHONEBOOK_HPP
+# define PHONEBOOK_HPP
 
-class PhoneBook
+class   PhoneBook
 {
     public:
-        
+        PhoneBook(void);
+        ~PhoneBook(void);
 };
 
 #endif
