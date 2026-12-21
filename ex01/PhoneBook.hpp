@@ -11,23 +11,23 @@
 /* ************************************************************************** */
 
 #ifndef PHONEBOOK_HPP
-# define PHONEBOOK_HPP
+#define PHONEBOOK_HPP
 
 #include "Contact.hpp"
 
-class   PhoneBook
+class PhoneBook
 {
-    private:
-        static const int MAX_CONTACTS = 8;
+public:
+    PhoneBook();
 
-        Contact contacts[MAX_CONTACTS];
-        int     index;
-        int     contactCount;
+    void addContact();
 
-    public:
-        PhoneBook();
+private:
+    static const int MAX_CONTACTS = 8;
 
-        void    addContact();
+    Contact contacts[MAX_CONTACTS];
+    int index;
+    int contactCount;
 };
 
 #endif

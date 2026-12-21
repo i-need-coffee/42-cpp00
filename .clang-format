@@ -1,0 +1,23 @@
+BasedOnStyle: LLVM
+
+# The subject requires C++98: keep "> >" in nested templates
+Standard: c++03
+
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Linux style: braces on their own line for classes, functions and namespaces,
+# on the same line for if / else / for / while / switch
+BreakBeforeBraces: Linux
+
+PointerAlignment: Left
+DerivePointerAlignment: false
+AccessModifierOffset: -4
+
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+IndentCaseLabels: true
+InsertNewlineAtEOF: true

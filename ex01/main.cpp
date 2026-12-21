@@ -11,15 +11,14 @@
 /* ************************************************************************** */
 
 #include "PhoneBook.hpp"
-#include "Contact.hpp"
 
 #include <iostream>
 
-int	main(void)
+int main(void)
 {
-	PhoneBook	phoneBook;
+    PhoneBook phoneBook;
 
-	phoneBook.addContact();
+    phoneBook.addContact();
 
-	return 0;
+    return 0;
 }

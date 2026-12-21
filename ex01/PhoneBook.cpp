@@ -21,7 +21,7 @@ PhoneBook::PhoneBook()
     this->contactCount = 0;
 }
 
-void    PhoneBook::addContact()
+void PhoneBook::addContact()
 {
     std::string firstName;
     std::string lastName;
